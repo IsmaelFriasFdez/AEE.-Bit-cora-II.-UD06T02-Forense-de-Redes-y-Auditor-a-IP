@@ -1,5 +1,6 @@
 # Bitácora Técnica 2: Auditoría de Redes
 **Asignatura:** Sistemas Informáticos
+---
 **Ismael Frías Fernández**
 
 ---
